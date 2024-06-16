@@ -1,0 +1,1 @@
+The UOR Kernel manages resources through syscalls for calling processes. 
