@@ -6,5 +6,5 @@ Fibonacci is an operating system that makes use of the Universal Object Referenc
 - idM
 - Transport
 - Storage
-- Prompt
+- Reasoning
 - Content Resolution 
