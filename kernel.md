@@ -1,4 +1,11 @@
-The UOR Kernel manages resources through syscalls for calling processes. 
+The UOR Kernel is a collection of modules that host the UOR suite of syscalls. At the heart of the UOR Kernel sits the UOR encoder, the only component of the UOR Kernel lacking a public API. All kernel modules transact in UOR Encoded data. 
+
+
+
+ 
+________________________
+This section needs to be reorganized by module. 
+
 
 Syscalls:
 - read() - Read data from a file descriptor.
