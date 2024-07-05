@@ -1,1 +1,2 @@
-# Legal Disclaimer
+The second step a user is presented with is a legal disclaimer, shown only when first logging in.
+Once the user has scrolled through the disclaimer and accepted it, this screen will not be shown on future logins.

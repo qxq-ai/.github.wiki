@@ -1,1 +1,1 @@
-# Data Explorer
+The Data Explorer screen allows the user to view their data bundles, relationships amongst distinct agent threads and their data, and bundle data sources, which once stored and named can have agents launched using them. After the user finishes their first agent conversation, the Data Explorer will open automatically and its elements should be shown.
